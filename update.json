@@ -1,8 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "0.3.3",
-  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.3.apk.b64",
+  "versionCode": 9,
+  "versionName": "0.3.4",
+  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.4.apk.b64",
   "apkEncoding": "base64",
-  "notes": "日志直传：设置>探针日志「上传日志给 Muse」一点直达后台（最近500KB、序列号打码、gzip压缩），分享/复制兜底；异常断开/配对失败自动弹窗上传；日志页只显示最近300行。STA配对成功后主动断开配对会话并重连建正常会话恢复App控制，断开日志记录最后事务。",
-  "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24"
+  "notes": "日志上传切永久后台 Supabase（insert-only，序列号打码，gzip），失败自动 webhook 兜底；设置新增「管理台」入口显示最近上传结果。",
+  "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
+  "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
+  "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
 }
