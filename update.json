@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "0.3.8",
-  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.8.apk.b64",
+  "versionCode": 14,
+  "versionName": "0.3.9",
+  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.9.apk.b64",
   "apkEncoding": "base64",
-  "notes": "性能大修：图库只读最新120个不再全量遍历；命令队列优先级（快门/LiveView退出插队）；断线清队列只弹一个汇总框；LiveView退出必发三行响应+帧率自适应；镜头卡显示焦段/最大光圈；自拍新增0秒立即拍（默认0秒）；日志限流合并、上传截断2000行。",
+  "notes": "下载不堵操作：分片让行（256KB起步自适应到4MB，快门/LiveView/参数插队执行），下载可暂停/取消、显示速度与剩余时间；下载提速（大接收缓冲+流式落盘）；日志上传直传不再先读update.json、只传最近1000行、成功后清除已上传部分只传增量。",
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
