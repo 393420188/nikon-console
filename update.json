@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "0.2.2",
+  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.2.2.apk.b64",
+  "apkEncoding": "base64",
+  "notes": "保活与断线自动重连、相机 Wi-Fi 网络绑定防 VPN 劫持、尼康快门路径、Live View 入口序列、应用内更新。"
+}
