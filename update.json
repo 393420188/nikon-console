@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.1.apk.b64",
+  "versionCode": 7,
+  "versionName": "0.3.2",
+  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.2.apk.b64",
   "apkEncoding": "base64",
-  "notes": "STA 模式优先：局域网自动发现相机（mDNS+子网扫描，免切 Wi-Fi）；修保活线程触碰 View 异常、重连看门狗与连接流程互斥；状态页显示模式/相机IP/手机IP。"
+  "notes": "STA 引导与首次配对：持续发现 90 秒（每 6 秒重扫、可取消）、首次配对流程（进配对模式→读码核对→完成配对）、被拒时引导保持相机在连接向导配对页新建配置文件重试、IP 规范化去重。"
 }
