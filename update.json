@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.0.apk.b64",
+  "versionCode": 6,
+  "versionName": "0.3.1",
+  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.1.apk.b64",
   "apkEncoding": "base64",
-  "notes": "存储/图库打通（厂商存储ID+缩略图+分块下载）、参数真实读写（快门/光圈/ISO等8项）、断线缓解（Wi-Fi锁+前台服务+60秒重连）、触控对焦帧间插队。"
+  "notes": "STA 模式优先：局域网自动发现相机（mDNS+子网扫描，免切 Wi-Fi）；修保活线程触碰 View 异常、重连看门狗与连接流程互斥；状态页显示模式/相机IP/手机IP。"
 }
