@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "0.3.10",
-  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.10.apk.b64",
+  "versionCode": 16,
+  "versionName": "0.3.11",
+  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.11.apk.b64",
   "apkEncoding": "base64",
-  "notes": "检查更新修复：手动检查不受防抖、点击立即显示检查中、失败明确弹窗可重试、绑定相机Wi-Fi导致外网重置时自动解绑重试并切jsdelivr镜像；下载进度全局可见：任何页面顶部进度横幅（进度条/百分比/速度/剩余/队列数/暂停取消），正在下载的图上叠加百分比，完成后横幅提示。",
+  "notes": "下载时LiveView保帧：取景活跃时下载分片上限128KB、片间强制让行拉一帧再续传，目标下载中帧率≥5fps，不取景时恢复大分片保速度，日志记下载中帧率。含v0.3.10全部改动：检查更新修复（手动不受防抖、点击即反馈、失败弹窗重试、解绑重试+jsdelivr镜像）、下载进度全局横幅。",
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
