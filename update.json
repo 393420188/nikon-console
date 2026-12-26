@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.2.2",
-  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.2.2.apk.b64",
+  "versionCode": 5,
+  "versionName": "0.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.0.apk.b64",
   "apkEncoding": "base64",
-  "notes": "保活与断线自动重连、相机 Wi-Fi 网络绑定防 VPN 劫持、尼康快门路径、Live View 入口序列、应用内更新。"
+  "notes": "存储/图库打通（厂商存储ID+缩略图+分块下载）、参数真实读写（快门/光圈/ISO等8项）、断线缓解（Wi-Fi锁+前台服务+60秒重连）、触控对焦帧间插队。"
 }
