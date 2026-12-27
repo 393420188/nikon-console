@@ -1,11 +1,11 @@
 {
-  "versionCode": 23,
-  "versionName": "0.3.18",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.18.apk.b64",
+  "versionCode": 25,
+  "versionName": "0.3.20",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.20.apk.b64",
   "apkEncoding": "base64",
-  "notes": "检查更新与下载提速：jsdelivr/raw/ghfast 三源并行检查取高版本、镜像防缓存、超时4秒、结果缓存10分钟；下载多源探针+4连接分片并行、失败换源续传、进度带速度。",
-  "sha256": "f3988a3b1bacdf40bbc79d206ce5b705905c9e61040667da7f76e07850a845d4",
-  "size": 180645,
+  "notes": "攒批版：状态事件驱动提速（保活1秒/事件合并/原地刷新）；色调模式/AF区域/减震接通点选写入回读；云创滤镜上首页；白平衡中文名称（0x8016自然光自动）；含v0.3.19首页实景小窗+全量探针+本地自检。",
+  "sha256": "b214e93e34ad6e23de98eb8567ea1115f871c10829068087feaf32c201b1f219",
+  "size": 184741,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
