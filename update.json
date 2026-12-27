@@ -1,11 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "0.3.21",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.21.apk.b64",
+  "versionCode": 27,
+  "versionName": "0.3.22",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.22.apk.b64",
   "apkEncoding": "base64",
-  "notes": "攒批版：实景置底小窗+按钮间距美化；波轮同步提速（事件通道即时派发/合并40ms/保活300ms，日志记延迟）；云创小方块二级菜单+无滤镜恢复标准+NP3/NCP本地导入+官方站账号同步；一键连接已连接设备。",
-  "sha256": "cf03d881953e93ed03ada3889b9884a93f91eca8130d47aea56f050890fbdfbb",
-  "size": 188837,
+  "notes": "攒批版：一键连接改版（顶部未连接小按钮→已连接设备二级菜单，AP/STA都列、可删、连接成功自动登记）；云创小入口贴色调模式后无说明；实景移参数区下方小窗可放大；波轮同步零合并提速（保活150ms/LV每2帧，日志记延迟）。",
+  "sha256": "a72e94e82e975b13e17acd5a924186fa14590db919009a3584507bd7fbf3d87f",
+  "size": 192933,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
