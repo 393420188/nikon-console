@@ -1,11 +1,11 @@
 {
-  "versionCode": 20,
-  "versionName": "0.3.15",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.15.apk.b64",
+  "versionCode": 21,
+  "versionName": "0.3.16",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.16.apk.b64",
   "apkEncoding": "base64",
-  "notes": "二级菜单现代化：全部选择器/确认弹窗换自绘 bottom sheet 圆角卡（奶油底、橄榄金选中打勾、深色适配、宽屏限宽），弃系统 AlertDialog/Spinner 古老样式；含 v0.3.14 屏闪修复+快门0xD100探针+自检探针轮。",
-  "sha256": "62371e5baeeadb85d0eb09275b17c99d33eb8f749ab6dc7a088de8c12a8eb137",
-  "size": 168357,
+  "notes": "自检探针接通：快门0xD100有理数解析（1/80等）可调回读、优化校准0xD200点选、画质/尺寸点选写入回读、时钟同步；更新默认走jsdelivr镜像。",
+  "sha256": "74fc67faee1804bd834478078fd1004f6c6c32c4739ec178310863ee8eb44894",
+  "size": 172453,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
