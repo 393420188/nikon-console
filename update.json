@@ -1,7 +1,7 @@
 {
   "versionCode": 20,
   "versionName": "0.3.15",
-  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.15.apk.b64",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.15.apk.b64",
   "apkEncoding": "base64",
   "notes": "二级菜单现代化：全部选择器/确认弹窗换自绘 bottom sheet 圆角卡（奶油底、橄榄金选中打勾、深色适配、宽屏限宽），弃系统 AlertDialog/Spinner 古老样式；含 v0.3.14 屏闪修复+快门0xD100探针+自检探针轮。",
   "sha256": "62371e5baeeadb85d0eb09275b17c99d33eb8f749ab6dc7a088de8c12a8eb137",
