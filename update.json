@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "0.3.16",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.16.apk.b64",
+  "versionCode": 22,
+  "versionName": "0.3.17",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.17.apk.b64",
   "apkEncoding": "base64",
-  "notes": "自检探针接通：快门0xD100有理数解析（1/80等）可调回读、优化校准0xD200点选、画质/尺寸点选写入回读、时钟同步；更新默认走jsdelivr镜像。",
-  "sha256": "74fc67faee1804bd834478078fd1004f6c6c32c4739ec178310863ee8eb44894",
-  "size": 172453,
+  "notes": "LiveView清晰度：0xD1AC设最大档+全分辨率解码；点对焦补AfDrive驱动+对焦框黄/绿/红反馈+letterbox坐标映射，AF-ON接通；控制页顶部新增实景监看卡片共用拉帧管线。",
+  "sha256": "a2a2fbc06f9473e7b3dbca07b085e67fe7ab50f68520651a5edd9b9ebf8c9767",
+  "size": 176549,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
