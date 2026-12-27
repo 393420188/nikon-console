@@ -1,11 +1,11 @@
 {
-  "versionCode": 27,
-  "versionName": "0.3.22",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.22.apk.b64",
+  "versionCode": 28,
+  "versionName": "0.3.23",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.23.apk.b64",
   "apkEncoding": "base64",
-  "notes": "攒批版：一键连接改版（顶部未连接小按钮→已连接设备二级菜单，AP/STA都列、可删、连接成功自动登记）；云创小入口贴色调模式后无说明；实景移参数区下方小窗可放大；波轮同步零合并提速（保活150ms/LV每2帧，日志记延迟）。",
-  "sha256": "a72e94e82e975b13e17acd5a924186fa14590db919009a3584507bd7fbf3d87f",
-  "size": 192933,
+  "notes": "攒批版：云创滤镜细节参数（二级菜单每项带说明，导入NP3解析名称/锐化/对比/饱和等）+首页小方块入口+相机自定义槽位名称探针+连接旁断开按钮+更新源换可靠镜像多源取高版本。",
+  "sha256": "755e05ff3ee60c1528215852863813dc357612ef79429f0326c39be3415e172c",
+  "size": 197029,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
