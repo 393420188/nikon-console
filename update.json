@@ -1,11 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "0.3.24",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.24.apk.b64",
+  "versionCode": 32,
+  "versionName": "0.3.27",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.27.apk.b64",
   "apkEncoding": "base64",
-  "notes": "更新源彻底解决：Supabase 分发优先（清单+安装包），多镜像兜底取高版本；提示框只显示最新一条不排队。",
-  "sha256": "68955c3d7b237628d44a5e2df9a4f4484fc8e9c00c11a087bed4c7adcc7a3ffa",
-  "size": 197029,
+  "notes": "攒批：照片监看界面（顶部菜单/画面源/尺寸质量QVGA-VGA-XGA+质量档/退出、曝光参数条、左侧倍率全图、工具分组构图网格安全框水平/对焦辅助峰值放大、曝光补偿刻度、存储格式条、拍摄栏快门居中；峰值本地处理、水平手机传感器）。",
+  "sha256": "b4810d366a9712a54760850a83585fabf4cf9c450435c3dda1e08f153ca52a92",
+  "size": 213413,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
