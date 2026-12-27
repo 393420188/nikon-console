@@ -1,9 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "0.3.11",
-  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.11.apk.b64",
+  "versionCode": 17,
+  "versionName": "0.3.12",
+  "apkUrl": "https://raw.githubusercontent.com/393420188/nikon-console/main/nikon-console-v0.3.12.apk.b64",
   "apkEncoding": "base64",
-  "notes": "下载时LiveView保帧：取景活跃时下载分片上限128KB、片间强制让行拉一帧再续传，目标下载中帧率≥5fps，不取景时恢复大分片保速度，日志记下载中帧率。含v0.3.10全部改动：检查更新修复（手动不受防抖、点击即反馈、失败弹窗重试、解绑重试+jsdelivr镜像）、下载进度全局横幅。",
+  "notes": "低风险修复包：PTP解析边界检查（短包不再崩）、更新包https+sha256校验、LiveView快速停启防竞态、GUID/配对标记同步落盘、保活服务不常驻假通知、重连退避抖动+Wi-Fi提前重试至少等2.5秒防相机wedge、LiveView首帧头部日志与相同帧卡住报警。含v0.3.11全部改动（下载时LiveView保帧）。",
+  "sha256": "5aeccb2c060688b4cf47771462b4e53ff0e2c02e4a5f6e74260b37bac47c5769",
+  "size": 160165,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
