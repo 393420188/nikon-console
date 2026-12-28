@@ -1,11 +1,11 @@
 {
-  "versionCode": 34,
-  "versionName": "0.3.29",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.29.apk.b64",
+  "versionCode": 37,
+  "versionName": "0.3.32",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.32.apk.b64",
   "apkEncoding": "base64",
-  "notes": "攒批：首页去实景只留监看按钮、全属性名称+当前值内容、云创实时同步（事件+3秒轮询回读0xD200）、删就绪状态、已连接信息缩小、尺寸品质拆两个二级菜单、主卡槽切换修复（枚举顺序映射+延时复读）。",
-  "sha256": "2764998f20e69d1a9ed437af6c3325dafc706a666bc3672d8e0b1ee469ab1c83",
-  "size": 217509,
+  "notes": "攒批：全属性名称与选项真实映射补全（公开码表532项目录，含0x1Dxxxx扩展码）、选项显示真实功能名、选项与写入值对应回读、可改无列表步进修复、菜单显示已命名覆盖率。",
+  "sha256": "a8c1fc21d248eff365941039a957b2c16541689c9e73359fe2ac7fdfe9e82db5",
+  "size": 229797,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
