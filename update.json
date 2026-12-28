@@ -1,11 +1,11 @@
 {
-  "versionCode": 62,
-  "versionName": "0.3.57",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.57.apk.b64",
+  "versionCode": 64,
+  "versionName": "0.3.59",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.59.apk.b64",
   "apkEncoding": "base64",
-  "notes": "攒批：底部导航液态玻璃（悬浮胶囊/顶部镜面高光/边缘折射微色散/底部辉光），可滑动拖动弹性指示器（拉伸形变/边缘橡皮筋/松手弹簧吸附切页），深浅色双套；含 v0.3.56 整体液态玻璃与电动镜头伸缩。",
-  "sha256": "7262adbe86f0f91a90455053795c52a8eef8d24dc9069bff8d7f777e58b86470",
-  "size": 270757,
+  "notes": "液态玻璃动效：玻璃边泛光、弹窗背景高斯模糊(API31+)、液体拖动(速度拉伸/倾斜/甩动惯性)、边缘放大、按压鼓起；导航绘制零分配缓存+弹簧物理，性能优化跟手。含v0.3.58闪退修复。",
+  "sha256": "e6bbdbd288b725931f0317935bee8292c95676c046448f23cce85d8f640be838",
+  "size": 274853,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
