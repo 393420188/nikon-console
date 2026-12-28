@@ -1,11 +1,11 @@
 {
-  "versionCode": 73,
-  "versionName": "0.3.62",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.62.apk.b64",
+  "versionCode": 74,
+  "versionName": "0.3.63",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.63.apk.b64",
   "apkEncoding": "base64",
-  "notes": "速传实时显示新拍照片+编辑分享按钮、App拍完弹预览（首页/监看）；含首页弹窗缩小、菜单加快、云创别名、监看美化、苹果白、图库放大预览。",
-  "sha256": "f4961d913708e7e48bd810deaac3c120a318d7b41910a4f355452d7d4577f156",
-  "size": 291237,
+  "notes": "App图标换液态玻璃光圈、玻璃折射边缘弯曲质感优化；含速传实时显示、拍完弹预览。",
+  "sha256": "e605c8c1d3c5cb223527fdd53518e2081fc183d13aece8609db87edc39ce2c54",
+  "size": 463712,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
