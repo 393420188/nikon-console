@@ -1,11 +1,11 @@
 {
-  "versionCode": 47,
-  "versionName": "0.3.42",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.42.apk.b64",
+  "versionCode": 56,
+  "versionName": "0.3.51",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.51.apk.b64",
   "apkEncoding": "base64",
-  "notes": "攒批：版权与IPTC真接通（摄影者/版权填写写入回读、自动附加开关、IPTC预设选择）。",
-  "sha256": "cdac0216433fc4def233de4fd566ddc6fa09408507ed2df296530760445c356f",
-  "size": 246181,
+  "notes": "攒批：特殊拍摄真功能接通（间隔/包围/HDR/像素位移/预拍静音按探针可写码写入回读）。",
+  "sha256": "54e53412dffc297a217f1b8064d4a6f343091f595b3aa5810d35ca43247e731b",
+  "size": 258469,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
