@@ -1,15 +1,15 @@
 {
-  "versionCode": 86,
-  "versionName": "0.3.75",
-  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.3.75/nikon-z6iii-console-v0.3.75.apk",
+  "versionCode": 87,
+  "versionName": "0.3.76",
+  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.3.76/nikon-z6iii-console-v0.3.76.apk",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.3.75/nikon-z6iii-console-v0.3.75.apk",
-    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.3.75/nikon-z6iii-console-v0.3.75.apk",
-    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.3.75/nikon-z6iii-console-v0.3.75.apk",
-    "https://github.com/393420188/nikon-console/releases/download/v0.3.75/nikon-z6iii-console-v0.3.75.apk"
+    "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.3.76/nikon-z6iii-console-v0.3.76.apk",
+    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.3.76/nikon-z6iii-console-v0.3.76.apk",
+    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.3.76/nikon-z6iii-console-v0.3.76.apk",
+    "https://github.com/393420188/nikon-console/releases/download/v0.3.76/nikon-z6iii-console-v0.3.76.apk"
   ],
-  "notes": "iOS式重设计：玻璃只功能层、左dock滑动融合、沉浸黑边、五套外观、过渡动画。镜像多源免VPN。",
-  "sha256": "f7606b451320caab6227f5154299dad5420f3826d2a11173726f968a7145b5fa",
+  "notes": "修复dock重影、切页重叠、菜单白底，dock通透。镜像多源免VPN。",
+  "sha256": "934e92732a8ab3ce67d074d050b0d79c180cd1737df5441234408e772785de6c",
   "size": 104650760,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
