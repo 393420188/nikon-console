@@ -1,11 +1,11 @@
 {
-  "versionCode": 79,
-  "versionName": "0.3.68",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.68.apk.b64",
+  "versionCode": 80,
+  "versionName": "0.3.69",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.69.apk.b64",
   "apkEncoding": "base64",
-  "notes": "办事处通宵整合版：AGY 液态玻璃材质引擎（API33+ AGSL 真折射、26-32 降级，取景繁忙暂停采样保帧）、界面做大（卡片/按钮/参数卡/快门栏放大，新增快捷操作卡）、新石墨玻璃光圈图标；核心连接/快门/取景/下载不变。真机观感待验证。",
-  "sha256": "c4cadd5d723789f91395a25cbc850fed352e0aaa9aabe157b9799960e3981e48",
-  "size": 476000,
+  "notes": "紧凑精致版：界面整体收小、苹果白灰去蓝（玻璃无固有色、背景中性灰阶、高光无色、蓝只单点强调），内置7套材质包（苹果白/苹果灰/液态玻璃Regular/液态玻璃Clear/磨砂玻璃/深空石墨/跟随系统，设置→外观切换）；核心连接/快门/取景/下载不变。真机观感待验证。",
+  "sha256": "d9fbd5ddb56e75c6994fc653868e13e55f4820e1026ccc7abfbf99375332bca7",
+  "size": 480096,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
