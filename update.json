@@ -1,7 +1,7 @@
 {
   "versionCode": 82,
   "versionName": "0.3.71",
-  "apkUrl": "https://muse.ai/files/1544807368706549/30384356884490287/xje2zmzvncvlg9k2ccowuzve/nikon-z6iii-console-v0.3.71.apk",
+  "apkUrl": "https://github.com/393420188/nikon-console/releases/download/v0.3.71/nikon-z6iii-console-v0.3.71.apk",
   "notes": "玻璃光影版正式发布：液态玻璃真半透明+彩色极光氛围背景、边缘斑斓色散随倾斜流动、光影高光跟随手机倾斜（外观可关）、dock悬浮胶囊、二级菜单玻璃材质、深色字体修复、首页相机图四档可选、字体/LUT/纹理/音效/指南资源、拖影与飞字修复。（内容同 v0.3.70 迭代包，升版本号以便 App 内更新）",
   "sha256": "0ef45689498c55a6f896aaeac9a7274724a24cbdb516de7b7a6c117a6171024d",
   "size": 69128583,
