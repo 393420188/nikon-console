@@ -1,11 +1,10 @@
 {
-  "versionCode": 80,
-  "versionName": "0.3.69",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/393420188/nikon-console@main/nikon-console-v0.3.69.apk.b64",
-  "apkEncoding": "base64",
-  "notes": "紧凑精致版：界面整体收小、苹果白灰去蓝（玻璃无固有色、背景中性灰阶、高光无色、蓝只单点强调），内置7套材质包（苹果白/苹果灰/液态玻璃Regular/液态玻璃Clear/磨砂玻璃/深空石墨/跟随系统，设置→外观切换）；核心连接/快门/取景/下载不变。真机观感待验证。",
-  "sha256": "d9fbd5ddb56e75c6994fc653868e13e55f4820e1026ccc7abfbf99375332bca7",
-  "size": 480096,
+  "versionCode": 81,
+  "versionName": "0.3.70",
+  "apkUrl": "https://muse.ai/files/1544807368706549/3032238957108910/gumlorbtq4gpkelbe0cyodkk/nikon-z6iii-console-v0.3.70.apk",
+  "notes": "玻璃光影版：液态玻璃真半透明+彩色极光氛围背景、边缘斑斓色散随倾斜流动、光影高光跟随手机倾斜（外观可关）、dock悬浮胶囊、二级菜单玻璃材质、深色字体修复、首页相机图四档可选（石墨线条/写实/液态玻璃/扁平灰）、字体/LUT/纹理/音效/指南资源扩充至66MB、拖影与飞字修复。",
+  "sha256": "1a1ef75ca0dc9e2c9e9945bdb1580fcf5102eecbebd4586cff79decf7aa0a4ef",
+  "size": 69128583,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
