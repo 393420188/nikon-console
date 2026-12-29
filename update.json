@@ -1,16 +1,16 @@
 {
-  "versionCode": 87,
-  "versionName": "0.3.76",
-  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.3.76/nikon-z6iii-console-v0.3.76.apk",
+  "versionCode": 88,
+  "versionName": "0.3.77",
+  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.3.77/nikon-z6iii-console-v0.3.77.apk",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.3.76/nikon-z6iii-console-v0.3.76.apk",
-    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.3.76/nikon-z6iii-console-v0.3.76.apk",
-    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.3.76/nikon-z6iii-console-v0.3.76.apk",
-    "https://github.com/393420188/nikon-console/releases/download/v0.3.76/nikon-z6iii-console-v0.3.76.apk"
+    "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.3.77/nikon-z6iii-console-v0.3.77.apk",
+    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.3.77/nikon-z6iii-console-v0.3.77.apk",
+    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.3.77/nikon-z6iii-console-v0.3.77.apk",
+    "https://github.com/393420188/nikon-console/releases/download/v0.3.77/nikon-z6iii-console-v0.3.77.apk"
   ],
-  "notes": "修复dock重影、切页重叠、菜单白底，dock通透。镜像多源免VPN。",
-  "sha256": "934e92732a8ab3ce67d074d050b0d79c180cd1737df5441234408e772785de6c",
-  "size": 104650760,
+  "notes": "更新下载多源并行提速、断点续传，弹窗白底修复。镜像多源免VPN。",
+  "sha256": "153f21a536d505c5ad047994c767599faa6c08a8cf0ea3cc114057f80405b738",
+  "size": 104654856,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
