@@ -1,16 +1,16 @@
 {
-  "versionCode": 109,
-  "versionName": "0.5.8",
-  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.5.8/nikon-z6iii-console-v0.5.8.apk",
+  "versionCode": 111,
+  "versionName": "0.6.0",
+  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.0/nikon-z6iii-console-v0.6.0.apk",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.5.8/nikon-z6iii-console-v0.5.8.apk",
-    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.5.8/nikon-z6iii-console-v0.5.8.apk",
-    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.5.8/nikon-z6iii-console-v0.5.8.apk",
-    "https://github.com/393420188/nikon-console/releases/download/v0.5.8/nikon-z6iii-console-v0.5.8.apk"
+    "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.0/nikon-z6iii-console-v0.6.0.apk",
+    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.6.0/nikon-z6iii-console-v0.6.0.apk",
+    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.6.0/nikon-z6iii-console-v0.6.0.apk",
+    "https://github.com/393420188/nikon-console/releases/download/v0.6.0/nikon-z6iii-console-v0.6.0.apk"
   ],
-  "notes": "玻璃壁纸可上传自定义图片；首页相机动态三档可切换；相机可手拖旋转。",
-  "sha256": "38c3e7ffbb9bdb8b0b8ff5f63b75633c7ac1b844f61b1eb78f6153a488c3a87e",
-  "size": 104732680,
+  "notes": "五键Dock与摄影工作台；修图增强（模板/108滤镜/消除笔/瘦脸笔/第三方修图）；场景预设、配方库、离线手册、镜头图鉴；参数上下滑动、图库锁定删除。",
+  "sha256": "d139178f904d2509a305fb4b9c7ce0423d8be7c49fbc7154068ccae580dcdb61",
+  "size": 148965224,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
