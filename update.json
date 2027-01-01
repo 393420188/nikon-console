@@ -1,15 +1,15 @@
 {
-  "versionCode": 111,
-  "versionName": "0.6.0",
-  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.0/nikon-z6iii-console-v0.6.0.apk",
+  "versionCode": 112,
+  "versionName": "0.6.1",
+  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.1/nikon-z6iii-console-v0.6.1.apk",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.0/nikon-z6iii-console-v0.6.0.apk",
-    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.6.0/nikon-z6iii-console-v0.6.0.apk",
-    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.6.0/nikon-z6iii-console-v0.6.0.apk",
-    "https://github.com/393420188/nikon-console/releases/download/v0.6.0/nikon-z6iii-console-v0.6.0.apk"
+    "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.1/nikon-z6iii-console-v0.6.1.apk",
+    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.6.1/nikon-z6iii-console-v0.6.1.apk",
+    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.6.1/nikon-z6iii-console-v0.6.1.apk",
+    "https://github.com/393420188/nikon-console/releases/download/v0.6.1/nikon-z6iii-console-v0.6.1.apk"
   ],
-  "notes": "五键Dock与摄影工作台；修图增强（模板/108滤镜/消除笔/瘦脸笔/第三方修图）；场景预设、配方库、离线手册、镜头图鉴；参数上下滑动、图库锁定删除。",
-  "sha256": "d139178f904d2509a305fb4b9c7ce0423d8be7c49fbc7154068ccae580dcdb61",
+  "notes": "五键Dock与摄影工作台；修图增强（模板/108滤镜/消除笔/瘦脸笔/第三方修图）；场景预设、配方库、离线手册、镜头图鉴；参数上下滑动、图库锁定删除。v0.6.1 修复版本号撞车。",
+  "sha256": "01c7e1a4b0b4e5c8d44ecfb659fc418ef1166e1651ad48bf8fd266b61780258c",
   "size": 148965224,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
