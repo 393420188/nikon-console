@@ -1,16 +1,16 @@
 {
-  "versionCode": 112,
-  "versionName": "0.6.1",
-  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.1/nikon-z6iii-console-v0.6.1.apk",
+  "versionCode": 115,
+  "versionName": "0.6.4",
+  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.4/nikon-z6iii-console-v0.6.4.apk",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.1/nikon-z6iii-console-v0.6.1.apk",
-    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.6.1/nikon-z6iii-console-v0.6.1.apk",
-    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.6.1/nikon-z6iii-console-v0.6.1.apk",
-    "https://github.com/393420188/nikon-console/releases/download/v0.6.1/nikon-z6iii-console-v0.6.1.apk"
+    "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.4/nikon-z6iii-console-v0.6.4.apk",
+    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.6.4/nikon-z6iii-console-v0.6.4.apk",
+    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.6.4/nikon-z6iii-console-v0.6.4.apk",
+    "https://github.com/393420188/nikon-console/releases/download/v0.6.4/nikon-z6iii-console-v0.6.4.apk"
   ],
-  "notes": "五键Dock与摄影工作台；修图增强（模板/108滤镜/消除笔/瘦脸笔/第三方修图）；场景预设、配方库、离线手册、镜头图鉴；参数上下滑动、图库锁定删除。v0.6.1 修复版本号撞车。",
-  "sha256": "01c7e1a4b0b4e5c8d44ecfb659fc418ef1166e1651ad48bf8fd266b61780258c",
-  "size": 148965224,
+  "notes": "Prism 玻璃控件统一、WindowFit 安全区布局；Dock 自动横屏靠右、顶部避让、二级菜单去灰；五键Dock与摄影工作台、修图增强、第三方修图。",
+  "sha256": "096306fca2e9fac4dbae7da4c8ebd2ecba8a6f3dd28b251da191857caa83f830",
+  "size": 148977512,
   "logUploadUrl": "https://webhook.site/15f8f449-8cf0-423b-bd65-ca88cff9aa24",
   "logSupabaseUrl": "https://zxqbmgomlsyxetxnzdjs.supabase.co",
   "logSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cWJtZ29tbHN5eGV0eG56ZGpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyOTQ3NzAsImV4cCI6MjExMzg3MDc3MH0.CjziA00KOazsi0h8GOM2Qn5Dyah3tE2I7tAqCgP_gUY"
