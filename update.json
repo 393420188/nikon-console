@@ -1,11 +1,14 @@
 {
   "versionCode": 118,
   "versionName": "0.6.7",
-  "apkUrl": "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk",
+  "apkUrl": "https://cdn.gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk",
   "mirrors": [
+    "https://cdn.gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk",
+    "https://xsadwsd.kdns.fr/https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk",
+    "https://edgeone.gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk",
     "https://gh-proxy.com/https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk",
-    "https://gh-proxy.org/https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk",
-    "https://ghproxy.net/https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk",
+    "https://ghproxy.io/https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk",
+    "https://fastgit.cc/https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk",
     "https://github.com/393420188/nikon-console/releases/download/v0.6.7/nikon-z6iii-console-v0.6.7.apk"
   ],
   "notes": "Optics版：镜头图鉴扩至543支（副厂Z/F、组合筛选搜索、刻字绘制、景深适配、转接提示）；按机身显示功能（云创兼容显隐）；五键Dock、工作台、修图与第三方修图。",
